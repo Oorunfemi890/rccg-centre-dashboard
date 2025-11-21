@@ -5,7 +5,7 @@ export const authAPI = {
   // Login admin
   login: async (credentials) => {
     try {
-      const response = await apiClient.post('/auth/login', {
+      const response = await apiClient.post('/auth/admin/login', {
         email: credentials.email,
         password: credentials.password
       });
